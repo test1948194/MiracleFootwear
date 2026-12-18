@@ -1,0 +1,31 @@
+﻿<Window x:Class="MiracleFootwearWpf.Windows.OrdersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MiracleFootwearWpf"
+        mc:Ignorable="d"
+        Icon="/Images/Чудо Обувь.ico"
+        FontFamily="{StaticResource Calibri}"
+        Title="Чудо Обувь - Список заказов" Height="600" Width="900">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <ListView x:Name="OrdersListView" Grid.Row="0" SelectionMode="Single">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Дата заказа" Width="160" DisplayMemberBinding="{Binding OrderDate, StringFormat=dd.MM.yyyy}" />
+                    <GridViewColumn Header="Клиент" Width="300" DisplayMemberBinding="{Binding ClientFio}" />
+                    <GridViewColumn Header="Сумма" Width="120" DisplayMemberBinding="{Binding TotalSum}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Посмотреть состав заказа" Width="160" Background="{StaticResource Accent}" Margin="0,0,10,0" Click="ViewOrder_Click" />
+            <Button x:Name="deleteOrderBtn" Content="Удалить заказ" Background="{StaticResource Accent}" Width="160" Margin="0,0,10,0" Click="DeleteOrder_Click" />
+            <Button Content="Назад" Width="100" Background="{StaticResource Accent}" Click="Back_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

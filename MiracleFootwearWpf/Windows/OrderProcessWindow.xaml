@@ -1,0 +1,36 @@
+﻿<Window x:Class="MiracleFootwearWpf.Windows.OrderProcessWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MiracleFootwearWpf"
+        mc:Ignorable="d"
+        Icon="/Images/Чудо Обувь.ico"
+        FontFamily="{StaticResource Calibri}"
+        Title="Чудо Обувь - Оформление заказа" Height="500" Width="900">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <ListView x:Name="CartListView" Grid.Row="0" SelectionMode="Single">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Наименование" Width="200" DisplayMemberBinding="{Binding ProductName}" />
+                    <GridViewColumn Header="Производство" Width="180" DisplayMemberBinding="{Binding Manufacture}" />
+                    <GridViewColumn Header="Размер" Width="80" DisplayMemberBinding="{Binding Size}" />
+                    <GridViewColumn Header="Кол-во" Width="80" DisplayMemberBinding="{Binding Quantity}" />
+                    <GridViewColumn Header="Цена за ед" Width="100" DisplayMemberBinding="{Binding UnitPrice}" />
+                    <GridViewColumn Header="Сумма" Width="100" DisplayMemberBinding="{Binding Total}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <TextBlock x:Name="totalTb" FontSize="18" VerticalAlignment="Center" Margin="0,0,20,0" />
+            <Button Content="Подтвердить заказ" Background="{StaticResource Accent}" Width="160" Margin="0,0,10,0" Click="ConfirmOrder_Click" />
+            <Button Content="Удалить товарную позицию" Background="{StaticResource Accent}" Width="180" Margin="0,0,10,0" Click="RemoveItem_Click" />
+            <Button Content="Очистить корзину" Background="{StaticResource Accent}" Width="150" Margin="0,0,10,0" Click="ClearCart_Click" />
+            <Button Content="Назад" Width="100" Background="{StaticResource Accent}" Click="Back_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

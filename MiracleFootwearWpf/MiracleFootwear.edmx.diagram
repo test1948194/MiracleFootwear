@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7414eb57b7fa418292bbe98a3afde6f7" Name="Diagram1">
+        <EntityTypeShape EntityType="MiracleFootwearModel.Categories" Width="1.5" PointX="0.75" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Manufacturers" Width="1.5" PointX="3" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Order_Items" Width="1.5" PointX="9.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Orders" Width="1.5" PointX="7.5" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Products" Width="1.5" PointX="5.25" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Roles" Width="1.5" PointX="3" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Sizes" Width="1.5" PointX="5.25" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Stock_Items" Width="1.5" PointX="7.5" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Subcategories" Width="1.5" PointX="3" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MiracleFootwearModel.Users" Width="1.5" PointX="5.25" PointY="11.125" IsExpanded="true" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Subcategories_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Products_Manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Order_Items_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Order_Items_Stock_Items" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Products_Subcategories" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Stock_Items_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Users_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="MiracleFootwearModel.FK_Stock_Items_Sizes" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

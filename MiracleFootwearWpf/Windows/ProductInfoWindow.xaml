@@ -1,0 +1,48 @@
+﻿<Window x:Class="MiracleFootwearWpf.Windows.ProductInfoWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MiracleFootwearWpf"
+        mc:Ignorable="d"
+        Icon="/Images/Чудо Обувь.ico"
+        FontFamily="{StaticResource Calibri}"
+        Title="Чудо Обувь - Просмотр товара" Height="800" Width="600">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="250" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Image x:Name="productImage" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.ColumnSpan="2" Grid.Row="0"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Производство: " Grid.Row="1" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="manufactureTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="1" Grid.Column="1" Margin="10" FontSize="15"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Наименование: " Grid.Row="2" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="productNameTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="2" Grid.Column="1" Margin="10" FontSize="15" TextWrapping="Wrap"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Категория: " Grid.Row="3" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="categoryTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="1" Margin="10" FontSize="15"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Цена со скидкой: " Grid.Row="4" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="priceTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="4" Grid.Column="1" Margin="10" FontSize="15"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Состав: " Grid.Row="5" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="stockTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="5" Grid.Column="1" Margin="10" FontSize="15" TextWrapping="Wrap"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Описание: " Grid.Row="6" Grid.Column="0" FontSize="15"/>
+        <TextBlock x:Name="descriptionTb" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="6" Grid.Column="1" Margin="10" FontSize="15" TextWrapping="Wrap"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Размер: " Grid.Row="7" Grid.Column="0" FontSize="15" />
+        <ComboBox x:Name="ProductSizeCb" Margin="80,10" Grid.Row="7" Grid.Column="1"/>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Количество: " Grid.Row="8" Grid.Column="0" FontSize="15"/>
+        <TextBox x:Name="countTb" Grid.Row="8" Grid.Column="1" FontSize="15" Margin="80, 10" PreviewTextInput="CountTb_PreviewTextInput"/>
+        <Button Content="Добавить в заказ" Click="AddProductToCart_Click" Grid.Row="9" Background="{StaticResource Accent}" Grid.Column="0" Margin="80, 10,20,10"/>
+        <Button Content="Назад" Click="BackToProducts_Click" Grid.Row="9" Background="{StaticResource Accent}" Grid.Column="1" Margin="20, 10,80,10"/>
+    </Grid>
+</Window>

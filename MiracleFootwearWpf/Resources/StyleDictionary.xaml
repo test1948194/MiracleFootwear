@@ -1,0 +1,9 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:MiracleFootwearWpf" xmlns:win="clr-namespace:MiracleFootwearWpf.Windows">
+    <SolidColorBrush x:Key="Primary" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Dop1" Color="#D2F6E7" />
+    <SolidColorBrush x:Key="Accent" Color="#70B2AF" />
+    <SolidColorBrush x:Key="Count" Color="#FF8080" />
+    <FontFamily x:Key="Calibri">Calibri</FontFamily>
+    <win:ImgConverter x:Key="ImgConverter"/>
+</ResourceDictionary>
